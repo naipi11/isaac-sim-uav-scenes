@@ -1,0 +1,770 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World" (
+    variants = {
+        string illumination = "daylight"
+    }
+    prepend variantSets = "illumination"
+)
+{
+    def Xform "Bridge" (
+        prepend references = @../bridges/inspection_bridge/three_span_concrete_highway_bridge_metric_z_up.usda@
+    )
+    {
+        over "PhysicalGeometry"
+        {
+            over "BridgeDeckSlab" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "SouthGirder" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "CenterGirder" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "NorthGirder" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "SouthBarrier" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "NorthBarrier" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "WestAbutmentFoundation" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "WestAbutmentWall" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "EastAbutmentFoundation" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "EastAbutmentWall" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "Pier1Footing" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "Pier1Column" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "Pier1Cap" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "Pier2Footing" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "Pier2Column" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+
+            over "Pier2Cap" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Looks/Concrete>
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "faceVarying"
+                )
+            }
+        }
+    }
+
+    def "Looks"
+    {
+        def Material "Concrete"
+        {
+            token outputs:surface.connect = </World/Looks/Concrete/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor.connect = </World/Looks/Concrete/Pigment.outputs:rgb>
+                float inputs:roughness = 0.84
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Pigment"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./concrete_diffuse.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/Looks/Concrete/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "Gravel"
+        {
+            token outputs:surface.connect = </World/Looks/Gravel/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor.connect = </World/Looks/Gravel/Pigment.outputs:rgb>
+                float inputs:roughness = 0.96
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Pigment"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @./riverbank_gravel_diffuse.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/Looks/Gravel/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "Asphalt"
+        {
+            token outputs:surface.connect = </World/Looks/Asphalt/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.065, 0.071, 0.078)
+                float inputs:roughness = 0.85
+                token outputs:surface
+            }
+        }
+
+        def Material "LanePaint"
+        {
+            token outputs:surface.connect = </World/Looks/LanePaint/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.77, 0.74, 0.59)
+                float inputs:roughness = 0.85
+                token outputs:surface
+            }
+        }
+    }
+
+    def Mesh "Ground" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        int[] faceVertexCounts = [4]
+        int[] faceVertexIndices = [0, 1, 2, 3]
+        rel material:binding = </World/Looks/Gravel>
+        point3f[] points = [(-200, -150, 0), (344, -150, 0), (344, 150, 0), (-200, 150, 0)]
+        texCoord2f[] primvars:st = [(0, 0), (136, 0), (136, 75), (0, 75)] (
+            interpolation = "vertex"
+        )
+        uniform token subdivisionScheme = "none"
+    }
+
+    def Cube "GroundCollider" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        double size = 2
+        token visibility = "invisible"
+        float3 xformOp:scale = (272, 150, 0.1)
+        double3 xformOp:translate = (72, 0, -0.1)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "Road"
+    {
+        def Mesh "WestApproach" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/Asphalt>
+            point3f[] points = [(-90, -6.5, 0.015), (0, -6.5, 15), (0, 6.5, 15), (-90, 6.5, 0.015)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "WestRetainingFace" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/Concrete>
+            point3f[] points = [(0, -23, 0), (0, 23, 0), (0, 6.5, 15), (0, -6.5, 15)]
+            texCoord2f[] primvars:st = [(0, 0), (6, 0), (4, 2), (2, 2)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "WestLeftSlope" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3]
+            int[] faceVertexIndices = [0, 1, 2]
+            rel material:binding = </World/Looks/Gravel>
+            point3f[] points = [(-90, 6.5, 0.015), (0, 6.5, 15), (0, 23, 0)]
+            texCoord2f[] primvars:st = [(0, 0), (12, 0), (12, 3)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "WestRightSlope" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3]
+            int[] faceVertexIndices = [0, 2, 1]
+            rel material:binding = </World/Looks/Gravel>
+            point3f[] points = [(-90, -6.5, 0.015), (0, -6.5, 15), (0, -23, 0)]
+            texCoord2f[] primvars:st = [(0, 0), (12, 0), (12, 3)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "EastApproach" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/Asphalt>
+            point3f[] points = [(144, -6.5, 15), (234, -6.5, 0.015), (234, 6.5, 0.015), (144, 6.5, 15)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "EastRetainingFace" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [3, 2, 1, 0]
+            rel material:binding = </World/Looks/Concrete>
+            point3f[] points = [(144, -23, 0), (144, 23, 0), (144, 6.5, 15), (144, -6.5, 15)]
+            texCoord2f[] primvars:st = [(0, 0), (6, 0), (4, 2), (2, 2)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "EastLeftSlope" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3]
+            int[] faceVertexIndices = [0, 2, 1]
+            rel material:binding = </World/Looks/Gravel>
+            point3f[] points = [(234, 6.5, 0.015), (144, 6.5, 15), (144, 23, 0)]
+            texCoord2f[] primvars:st = [(0, 0), (12, 0), (12, 3)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "EastRightSlope" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3]
+            int[] faceVertexIndices = [0, 1, 2]
+            rel material:binding = </World/Looks/Gravel>
+            point3f[] points = [(234, -6.5, 0.015), (144, -6.5, 15), (144, -23, 0)]
+            texCoord2f[] primvars:st = [(0, 0), (12, 0), (12, 3)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "DeckSurface" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/Asphalt>
+            point3f[] points = [(0, -6.22, 15.006), (144, -6.22, 15.006), (144, 6.22, 15.006), (0, 6.22, 15.006)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash0" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(0.5, -0.06, 15.013), (3.5, -0.06, 15.013), (3.5, 0.06, 15.013), (0.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash6" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(6.5, -0.06, 15.013), (9.5, -0.06, 15.013), (9.5, 0.06, 15.013), (6.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash12" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(12.5, -0.06, 15.013), (15.5, -0.06, 15.013), (15.5, 0.06, 15.013), (12.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash18" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(18.5, -0.06, 15.013), (21.5, -0.06, 15.013), (21.5, 0.06, 15.013), (18.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash24" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(24.5, -0.06, 15.013), (27.5, -0.06, 15.013), (27.5, 0.06, 15.013), (24.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash30" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(30.5, -0.06, 15.013), (33.5, -0.06, 15.013), (33.5, 0.06, 15.013), (30.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash36" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(36.5, -0.06, 15.013), (39.5, -0.06, 15.013), (39.5, 0.06, 15.013), (36.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash42" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(42.5, -0.06, 15.013), (45.5, -0.06, 15.013), (45.5, 0.06, 15.013), (42.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash48" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(48.5, -0.06, 15.013), (51.5, -0.06, 15.013), (51.5, 0.06, 15.013), (48.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash54" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(54.5, -0.06, 15.013), (57.5, -0.06, 15.013), (57.5, 0.06, 15.013), (54.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash60" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(60.5, -0.06, 15.013), (63.5, -0.06, 15.013), (63.5, 0.06, 15.013), (60.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash66" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(66.5, -0.06, 15.013), (69.5, -0.06, 15.013), (69.5, 0.06, 15.013), (66.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash72" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(72.5, -0.06, 15.013), (75.5, -0.06, 15.013), (75.5, 0.06, 15.013), (72.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash78" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(78.5, -0.06, 15.013), (81.5, -0.06, 15.013), (81.5, 0.06, 15.013), (78.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash84" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(84.5, -0.06, 15.013), (87.5, -0.06, 15.013), (87.5, 0.06, 15.013), (84.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash90" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(90.5, -0.06, 15.013), (93.5, -0.06, 15.013), (93.5, 0.06, 15.013), (90.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash96" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(96.5, -0.06, 15.013), (99.5, -0.06, 15.013), (99.5, 0.06, 15.013), (96.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash102" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(102.5, -0.06, 15.013), (105.5, -0.06, 15.013), (105.5, 0.06, 15.013), (102.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash108" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(108.5, -0.06, 15.013), (111.5, -0.06, 15.013), (111.5, 0.06, 15.013), (108.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash114" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(114.5, -0.06, 15.013), (117.5, -0.06, 15.013), (117.5, 0.06, 15.013), (114.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash120" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(120.5, -0.06, 15.013), (123.5, -0.06, 15.013), (123.5, 0.06, 15.013), (120.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash126" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(126.5, -0.06, 15.013), (129.5, -0.06, 15.013), (129.5, 0.06, 15.013), (126.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash132" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(132.5, -0.06, 15.013), (135.5, -0.06, 15.013), (135.5, 0.06, 15.013), (132.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "CenterDash138" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(138.5, -0.06, 15.013), (141.5, -0.06, 15.013), (141.5, 0.06, 15.013), (138.5, 0.06, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "NorthEdge" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(0, 5.89, 15.013), (144, 5.89, 15.013), (144, 6.01, 15.013), (0, 6.01, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "SouthEdge" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/Looks/LanePaint>
+            point3f[] points = [(0, -6.01, 15.013), (144, -6.01, 15.013), (144, -5.89, 15.013), (0, -5.89, 15.013)]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+
+    def Camera "OverviewCamera"
+    {
+        float2 clippingRange = (0.05, 250)
+        float focalLength = 21
+        float horizontalAperture = 36
+        float verticalAperture = 20.25
+        matrix4d xformOp:transform = ( (0.754223339755924, 0.6566179663757458, 2.7755575615628914e-17, 0), (-0.22529012428667128, 0.258779196815771, 0.9392963787826932, -0), (0.6167588780603942, -0.7084392518261283, 0.3431068533353995, 0), (175.68, -122.39999999999998, 68.28, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Camera "InspectionCamera"
+    {
+        float2 clippingRange = (0.05, 250)
+        float focalLength = 21
+        float horizontalAperture = 36
+        float verticalAperture = 20.25
+        matrix4d xformOp:transform = ( (0.11588069956017841, -0.9932631390872431, 0, 0), (-0.09817407612244994, -0.011453642214285829, 0.9951033438078333, 0), (-0.9883994709867804, -0.1153132716151244, -0.09883994709867798, 0), (5.400000000000001, 4.8, 8.5, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def DomeLight "Sky"
+    {
+    }
+
+    def DistantLight "Sun"
+    {
+        float inputs:angle = 1.1
+        float3 xformOp:rotateXYZ = (47, -28, 32)
+        uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+    }
+    variantSet "illumination" = {
+        "daylight" {
+            over "Sky"
+            {
+                float inputs:intensity = 520
+            }
+
+            over "Sun"
+            {
+                color3f inputs:color = (1, 0.94, 0.83)
+                float inputs:intensity = 2700
+            }
+
+        }
+        "dim" {
+            over "Sky"
+            {
+                float inputs:intensity = 48
+            }
+
+            over "Sun"
+            {
+                color3f inputs:color = (0.87, 0.91, 1)
+                float inputs:intensity = 160
+            }
+
+        }
+    }
+}
+

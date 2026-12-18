@@ -1,0 +1,34 @@
+#usda 1.0
+(
+    defaultPrim = "HarborAndFarShore"
+    metersPerUnit = 1
+    upAxis = "Z"
+    customLayerData = {
+        string displayName = "harbor basin and far shore"
+        string description = "The composition layer references only the berthed vessel and far-shore industrial port. Water, HDR sky, World, cameras, lights, and PhysicsScene come from the main scene."
+    }
+)
+
+def Xform "HarborAndFarShore" (
+    customData = {
+        string displayName = "harbor basin and far shore"
+        string description = "Assembly entry for the harbor vessel, far-shore industrial port, and adjacent low-detail terminal."
+    }
+) {
+    def Xform "HarborFreighter" (
+        references = @./assets/berthed_container_ship.usda@
+        customData = {
+            string displayName = "berthed container ship"
+            string description = "About 160 m long, centered at x=115, y=25. The hull sits near water surface Z=-3 m."
+        }
+    ) {
+    }
+    def Xform "FarShorePort" (
+        references = @./assets/far_shore_industrial_port.usda@
+        customData = {
+            string displayName = "far-shore industrial port and adjacent terminal"
+            string description = "The far shore extends east to about x=1700 m and y=500-900 m. The adjacent apron covers x=245-645 m and y=-130-0 m."
+        }
+    ) {
+    }
+}

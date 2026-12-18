@@ -1,0 +1,1263 @@
+#usda 1.0
+(
+    "Parametric rubber-tired yard-crane unit. Portal legs at y=±14 m. Metric, right-handed ENU, Z up."
+    defaultPrim = "RubberTyredGantry_03"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "RubberTyredGantry_03" (
+    customData = {
+        string coordinateFrame = "Right-handed ENU; X east, Y north, Z up; meter"
+    }
+    displayName = "rubber-tired yard crane 03"
+)
+{
+    def Scope "Materials"
+    {
+        def Material "IndustrialRed"
+        {
+            token outputs:surface.connect = </RubberTyredGantry_03/Materials/IndustrialRed/PreviewSurface.outputs:surface>
+
+            def Shader "PreviewSurface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.88, 0.035, 0.025)
+                float inputs:roughness = 0.36
+                token outputs:surface
+            }
+        }
+
+        def Material "WarmWhite"
+        {
+            token outputs:surface.connect = </RubberTyredGantry_03/Materials/WarmWhite/PreviewSurface.outputs:surface>
+
+            def Shader "PreviewSurface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.96, 0.96, 0.93)
+                float inputs:roughness = 0.36
+                token outputs:surface
+            }
+        }
+
+        def Material "SafetyYellow"
+        {
+            token outputs:surface.connect = </RubberTyredGantry_03/Materials/SafetyYellow/PreviewSurface.outputs:surface>
+
+            def Shader "PreviewSurface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (1, 0.58, 0.015)
+                float inputs:roughness = 0.36
+                token outputs:surface
+            }
+        }
+
+        def Material "CableBlack"
+        {
+            token outputs:surface.connect = </RubberTyredGantry_03/Materials/CableBlack/PreviewSurface.outputs:surface>
+
+            def Shader "PreviewSurface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.035, 0.043, 0.05)
+                float inputs:roughness = 0.36
+                token outputs:surface
+            }
+        }
+
+        def Material "DarkSteel"
+        {
+            token outputs:surface.connect = </RubberTyredGantry_03/Materials/DarkSteel/PreviewSurface.outputs:surface>
+
+            def Shader "PreviewSurface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.22, 0.25, 0.28)
+                float inputs:roughness = 0.36
+                token outputs:surface
+            }
+        }
+
+        def Material "BlueGlass"
+        {
+            token outputs:surface.connect = </RubberTyredGantry_03/Materials/BlueGlass/PreviewSurface.outputs:surface>
+
+            def Shader "PreviewSurface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.1, 0.4, 0.52)
+                float inputs:roughness = 0.36
+                token outputs:surface
+            }
+        }
+
+        def Material "WheelHub"
+        {
+            token outputs:surface.connect = </RubberTyredGantry_03/Materials/WheelHub/PreviewSurface.outputs:surface>
+
+            def Shader "PreviewSurface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.56, 0.58, 0.58)
+                float inputs:roughness = 0.36
+                token outputs:surface
+            }
+        }
+    }
+
+    def Scope "Structure"
+    {
+        def Cube "GantryLeg_01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            float3 xformOp:scale = (0.875, 0.85, 8.2)
+            double3 xformOp:translate = (-6, -14, 8.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegBrace_01A" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            quatd xformOp:orient = (0.7354639196136171, 0, -0.6775638884611361, 0)
+            float3 xformOp:scale = (6.7225366, 0.16, 0.16)
+            double3 xformOp:translate = (-5.45, -14, 8.7)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "LegBrace_01B" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (0.6775638884611361, 0, -0.7354639196136172, 0)
+            float3 xformOp:scale = (6.7225366, 0.15, 0.15)
+            double3 xformOp:translate = (-5.45, -14, 8.7)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "GantryLeg_02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            float3 xformOp:scale = (0.875, 0.85, 8.2)
+            double3 xformOp:translate = (6, -14, 8.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegBrace_02A" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            quatd xformOp:orient = (0.6775638884611361, 0, -0.7354639196136172, 0)
+            float3 xformOp:scale = (6.7225366, 0.16, 0.16)
+            double3 xformOp:translate = (5.45, -14, 8.7)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "LegBrace_02B" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (0.7354639196136171, 0, -0.6775638884611361, 0)
+            float3 xformOp:scale = (6.7225366, 0.15, 0.15)
+            double3 xformOp:translate = (5.45, -14, 8.7)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "GantryLeg_03" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            float3 xformOp:scale = (0.875, 0.85, 8.2)
+            double3 xformOp:translate = (-6, 14, 8.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegBrace_03A" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            quatd xformOp:orient = (0.7354639196136171, 0, -0.6775638884611361, 0)
+            float3 xformOp:scale = (6.7225366, 0.16, 0.16)
+            double3 xformOp:translate = (-5.45, 14, 8.7)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "LegBrace_03B" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (0.6775638884611361, 0, -0.7354639196136172, 0)
+            float3 xformOp:scale = (6.7225366, 0.15, 0.15)
+            double3 xformOp:translate = (-5.45, 14, 8.7)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "GantryLeg_04" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            float3 xformOp:scale = (0.875, 0.85, 8.2)
+            double3 xformOp:translate = (6, 14, 8.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegBrace_04A" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            quatd xformOp:orient = (0.6775638884611361, 0, -0.7354639196136172, 0)
+            float3 xformOp:scale = (6.7225366, 0.16, 0.16)
+            double3 xformOp:translate = (5.45, 14, 8.7)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "LegBrace_04B" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (0.7354639196136171, 0, -0.6775638884611361, 0)
+            float3 xformOp:scale = (6.7225366, 0.15, 0.15)
+            double3 xformOp:translate = (5.45, 14, 8.7)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "LongitudinalTopGirder_01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (1, 0, 0, 0)
+            float3 xformOp:scale = (7, 0.625, 0.775)
+            double3 xformOp:translate = (0, -14, 18.3)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "EndPortal_01_01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (14, 0.5, 0.575)
+            double3 xformOp:translate = (-6, 0, 17)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "EndPortal_01_02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (14, 0.5, 0.575)
+            double3 xformOp:translate = (6, 0, 17)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "LongitudinalTopGirder_02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (1, 0, 0, 0)
+            float3 xformOp:scale = (7, 0.625, 0.775)
+            double3 xformOp:translate = (0, 14, 18.3)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "EndPortal_02_01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (14, 0.5, 0.575)
+            double3 xformOp:translate = (-6, 0, 17)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "EndPortal_02_02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (14, 0.5, 0.575)
+            double3 xformOp:translate = (6, 0, 17)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "TrolleyRail_01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (12.5, 0.19, 0.225)
+            double3 xformOp:translate = (-1.5, 0, 19.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "TrolleyRail_02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (12.5, 0.19, 0.225)
+            double3 xformOp:translate = (1.5, 0, 19.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+    }
+
+    def Scope "Details"
+    {
+        def Cube "LegStripe_01_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (-6, -14, 4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegStripe_01_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (-6, -14, 9.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegStripe_01_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (-6, -14, 15)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cylinder "Tire_01_01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-7.08, -14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_01_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-7.08, -13.66, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_01_02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-6.36, -14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_01_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-6.36, -13.66, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_01_03" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-5.64, -14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_01_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-5.64, -13.66, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_01_04" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-4.92, -14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_01_04" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-4.92, -13.66, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cube "LegStripe_02_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (6, -14, 4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegStripe_02_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (6, -14, 9.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegStripe_02_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (6, -14, 15)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cylinder "Tire_02_01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (4.92, -14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_02_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (4.92, -13.66, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_02_02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (5.64, -14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_02_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (5.64, -13.66, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_02_03" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (6.36, -14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_02_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (6.36, -13.66, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_02_04" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (7.08, -14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_02_04" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (7.08, -13.66, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cube "LegStripe_03_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (-6, 14, 4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegStripe_03_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (-6, 14, 9.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegStripe_03_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (-6, 14, 15)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cylinder "Tire_03_01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-7.08, 14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_03_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-7.08, 14.34, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_03_02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-6.36, 14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_03_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-6.36, 14.34, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_03_03" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-5.64, 14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_03_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-5.64, 14.34, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_03_04" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-4.92, 14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_03_04" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (-4.92, 14.34, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cube "LegStripe_04_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (6, 14, 4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegStripe_04_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (6, 14, 9.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "LegStripe_04_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (0.91, 0.88, 0.27)
+            double3 xformOp:translate = (6, 14, 15)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cylinder "Tire_04_01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (4.92, 14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_04_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (4.92, 14.34, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_04_02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (5.64, 14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_04_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (5.64, 14.34, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_04_03" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (6.36, 14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_04_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (6.36, 14.34, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "Tire_04_04" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            double height = 0.62
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.91
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (7.08, 14, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TireHub_04_04" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.08
+            rel material:binding = </RubberTyredGantry_03/Materials/WheelHub>
+            color3f[] primvars:displayColor = [(0.56, 0.58, 0.58)]
+            double radius = 0.38
+            quatd xformOp:orient = (0.7071067811865476, -0.7071067811865476, 0, 0)
+            double3 xformOp:translate = (7.08, 14.34, 1.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cube "Walkway_L_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double size = 2
+            float3 xformOp:scale = (1.05, 1.7, 0.09)
+            double3 xformOp:translate = (-6, -14, 19.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Handrail_L_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (1.6, 0.05, 0.05)
+            double3 xformOp:translate = (-6, -14, 20.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "Walkway_L_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double size = 2
+            float3 xformOp:scale = (1.05, 1.7, 0.09)
+            double3 xformOp:translate = (-6, 14, 19.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Handrail_L_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (1.6, 0.05, 0.05)
+            double3 xformOp:translate = (-6, 14, 20.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "Walkway_R_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double size = 2
+            float3 xformOp:scale = (1.05, 1.7, 0.09)
+            double3 xformOp:translate = (6, -14, 19.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Handrail_R_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (1.6, 0.05, 0.05)
+            double3 xformOp:translate = (6, -14, 20.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "Walkway_R_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double size = 2
+            float3 xformOp:scale = (1.05, 1.7, 0.09)
+            double3 xformOp:translate = (6, 14, 19.25)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Handrail_R_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (1.6, 0.05, 0.05)
+            double3 xformOp:translate = (6, 14, 20.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "TrolleyFrame" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/IndustrialRed>
+            color3f[] primvars:displayColor = [(0.88, 0.035, 0.025)]
+            double size = 2
+            float3 xformOp:scale = (2.8, 2.6, 0.825)
+            double3 xformOp:translate = (0, -2, 18.95)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "TrolleyCabin" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (1.3, 1.25, 0.825)
+            double3 xformOp:translate = (2.2, -2, 20.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cylinder "TrolleyRoller_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.6
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double radius = 0.32
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865476, 0)
+            double3 xformOp:translate = (-1.5, -3.9, 19.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TrolleyRoller_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.6
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double radius = 0.32
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865476, 0)
+            double3 xformOp:translate = (1.5, -3.9, 19.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TrolleyRoller_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.6
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double radius = 0.32
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865476, 0)
+            double3 xformOp:translate = (-1.5, -0.10000000000000009, 19.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "TrolleyRoller_04" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 0.6
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double radius = 0.32
+            quatd xformOp:orient = (0.7071067811865476, 0, 0.7071067811865476, 0)
+            double3 xformOp:translate = (1.5, -0.10000000000000009, 19.5)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cube "OperatorCabin" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/WarmWhite>
+            color3f[] primvars:displayColor = [(0.96, 0.96, 0.93)]
+            double size = 2
+            float3 xformOp:scale = (1.75, 1.7, 1.55)
+            double3 xformOp:translate = (7, 10, 15.2)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "CabinWindow" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/BlueGlass>
+            color3f[] primvars:displayColor = [(0.1, 0.4, 0.52)]
+            double size = 2
+            float3 xformOp:scale = (1.225, 0.04, 0.775)
+            double3 xformOp:translate = (7, 8.25, 15.3)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "AccessLadder" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/DarkSteel>
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.28)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, -0.7071067811865476, 0)
+            float3 xformOp:scale = (6.1, 0.1, 0.1)
+            double3 xformOp:translate = (7.5, 12.2, 8.1)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "WarningBeacon_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/SafetyYellow>
+            color3f[] primvars:displayColor = [(1, 0.58, 0.015)]
+            double size = 2
+            float3 xformOp:scale = (0.375, 0.375, 0.275)
+            double3 xformOp:translate = (-6, 0, 19.45)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "WarningBeacon_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/SafetyYellow>
+            color3f[] primvars:displayColor = [(1, 0.58, 0.015)]
+            double size = 2
+            float3 xformOp:scale = (0.375, 0.375, 0.275)
+            double3 xformOp:translate = (6, 0, 19.45)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Scope "Rigging"
+    {
+        def Cylinder "HoistCable_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 9.450000000000001
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.052
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:translate = (-5.35, -2.92, 13.325)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "HoistCable_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 9.450000000000001
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.052
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:translate = (-5.35, -1.08, 13.325)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "HoistCable_03" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 9.450000000000001
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.052
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:translate = (5.35, -2.92, 13.325)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cylinder "HoistCable_04" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            double height = 9.450000000000001
+            rel material:binding = </RubberTyredGantry_03/Materials/CableBlack>
+            color3f[] primvars:displayColor = [(0.035, 0.043, 0.05)]
+            double radius = 0.052
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:translate = (5.35, -1.08, 13.325)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Cube "SpreaderLong" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/SafetyYellow>
+            color3f[] primvars:displayColor = [(1, 0.58, 0.015)]
+            double size = 2
+            quatd xformOp:orient = (1, 0, 0, 0)
+            float3 xformOp:scale = (6.1, 0.175, 0.175)
+            double3 xformOp:translate = (0, -2, 8.2)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "SpreaderEnd_L" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/SafetyYellow>
+            color3f[] primvars:displayColor = [(1, 0.58, 0.015)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (1.2, 0.15, 0.15)
+            double3 xformOp:translate = (-6.1, -2, 8.2)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Cube "SpreaderEnd_R" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </RubberTyredGantry_03/Materials/SafetyYellow>
+            color3f[] primvars:displayColor = [(1, 0.58, 0.015)]
+            double size = 2
+            quatd xformOp:orient = (0.7071067811865476, 0, 0, 0.7071067811865476)
+            float3 xformOp:scale = (1.2, 0.15, 0.15)
+            double3 xformOp:translate = (6.1, -2, 8.2)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+    }
+}
+

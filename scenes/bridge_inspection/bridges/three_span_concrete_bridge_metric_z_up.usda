@@ -1,0 +1,256 @@
+#usda 1.0
+(
+    defaultPrim = "BridgeScene"
+    metersPerUnit = 1
+    upAxis = "Z"
+    customLayerData = {
+        string displayName = "original three-span concrete girder bridge"
+        string description = "Metric right-handed ENU: X east, +Y north and left of travel along +X, Z up, X cross Y = Z. Solid geometry is used for both display and static collision."
+    }
+)
+
+def Xform "BridgeScene" (
+    customData = { string displayName = "bridge scene" }
+) {
+    def Scope "PhysicalGeometry" {
+        # bridge deck；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "BridgeDeckSlab" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "bridge deck" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (18.000000, 0.000000, 8.050000)
+            float3 xformOp:scale = (18.000000, 4.000000, 0.150000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.660000, 0.680000, 0.700000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # south girder；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "SouthGirder" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "south girder" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (18.000000, -2.600000, 7.400000)
+            float3 xformOp:scale = (18.000000, 0.225000, 0.500000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.620000, 0.640000, 0.660000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # center girder；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "CenterGirder" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "center girder" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (18.000000, 0.000000, 7.400000)
+            float3 xformOp:scale = (18.000000, 0.225000, 0.500000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.620000, 0.640000, 0.660000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # north girder；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "NorthGirder" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "north girder" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (18.000000, 2.600000, 7.400000)
+            float3 xformOp:scale = (18.000000, 0.225000, 0.500000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.620000, 0.640000, 0.660000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # south concrete barrier；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "SouthBarrier" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "south concrete barrier" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (18.000000, -3.850000, 8.600000)
+            float3 xformOp:scale = (18.000000, 0.150000, 0.400000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.720000, 0.730000, 0.740000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # north concrete barrier；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "NorthBarrier" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "north concrete barrier" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (18.000000, 3.850000, 8.600000)
+            float3 xformOp:scale = (18.000000, 0.150000, 0.400000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.720000, 0.730000, 0.740000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # west abutment foundation；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "WestAbutmentFoundation" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "west abutment foundation" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (-0.350000, 0.000000, 0.450000)
+            float3 xformOp:scale = (1.600000, 4.500000, 0.450000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.580000, 0.600000, 0.620000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # west abutment body；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "WestAbutmentWall" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "west abutment body" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (0.000000, 0.000000, 3.900000)
+            float3 xformOp:scale = (0.650000, 4.500000, 3.000000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.640000, 0.660000, 0.680000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # east abutment foundation；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "EastAbutmentFoundation" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "east abutment foundation" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (36.350000, 0.000000, 0.450000)
+            float3 xformOp:scale = (1.600000, 4.500000, 0.450000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.580000, 0.600000, 0.620000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # east abutment body；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "EastAbutmentWall" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "east abutment body" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (36.000000, 0.000000, 3.900000)
+            float3 xformOp:scale = (0.650000, 4.500000, 3.000000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.640000, 0.660000, 0.680000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # first pier footing；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "Pier1Footing" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "first pier footing" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (12.000000, 0.000000, 0.450000)
+            float3 xformOp:scale = (2.100000, 2.100000, 0.450000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.560000, 0.580000, 0.600000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # first pier column；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "Pier1Column" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "first pier column" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (12.000000, 0.000000, 3.450000)
+            float3 xformOp:scale = (1.000000, 1.100000, 2.550000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.630000, 0.650000, 0.670000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # first pier cap beam；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "Pier1Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "first pier cap beam" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (12.000000, 0.000000, 6.425000)
+            float3 xformOp:scale = (0.750000, 4.600000, 0.425000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.600000, 0.620000, 0.640000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # second pier footing；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "Pier2Footing" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "second pier footing" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (24.000000, 0.000000, 0.450000)
+            float3 xformOp:scale = (2.100000, 2.100000, 0.450000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.560000, 0.580000, 0.600000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # second pier column；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "Pier2Column" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "second pier column" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (24.000000, 0.000000, 3.450000)
+            float3 xformOp:scale = (1.000000, 1.100000, 2.550000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.630000, 0.650000, 0.670000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+        # second pier cap beam；Geometry dimensions are taken directly from bridge_parameters.json.
+        def Cube "Pier2Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            customData = { string displayName = "second pier cap beam" }
+        ) {
+            double size = 2
+            double3 xformOp:translate = (24.000000, 0.000000, 6.425000)
+            float3 xformOp:scale = (0.750000, 4.600000, 0.425000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.600000, 0.620000, 0.640000)]
+            bool physics:collisionEnabled = true
+            rel material:binding = </BridgeScene/Materials/Concrete>
+        }
+
+    }
+    def Scope "Materials" {
+        def Material "Concrete" {
+            token outputs:surface.connect = </BridgeScene/Materials/Concrete/Preview.outputs:surface>
+            def Shader "Preview" {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.66, 0.68, 0.70)
+                float inputs:roughness = 0.86
+                token outputs:surface
+            }
+        }
+    }
+    def PhysicsScene "PhysicsScene" {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+    }
+}

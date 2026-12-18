@@ -1,0 +1,102 @@
+{
+  "project": "container_terminal",
+  "coordinate_system": "Local right-handed ENU, X east, Y toward the water, Z up",
+  "units": "m",
+  "dimension_source": "The reference image guides appearance and layout. Dimensions below are engineering assumptions for an original scene.",
+  "shoreline_y_m": 0,
+  "yard_bounds_xy_m": [
+    -245,
+    245,
+    -245,
+    0
+  ],
+  "water_surface_z_m": -3,
+  "block_center_x_m": [
+    -160,
+    -80,
+    0,
+    80,
+    160
+  ],
+  "block_center_y_m": [
+    -60,
+    -109,
+    -158,
+    -207
+  ],
+  "quay_crane_center_x_m": [
+    -157,
+    -88,
+    -19,
+    54
+  ],
+  "quay_crane_rail_y_m": [
+    -4,
+    -26
+  ],
+  "time_codes_per_second": 24,
+  "end_time_code": 1440,
+  "material_seed": 11427,
+  "cameras": [
+    {
+      "id": "ReferenceView",
+      "name": "reference_view",
+      "position_m": [
+        -103,
+        -290,
+        49.4
+      ],
+      "target_m": [
+        37,
+        -25,
+        30
+      ],
+      "focal_length_mm": 17
+    },
+    {
+      "id": "QuayWalk",
+      "name": "quay_operations_view",
+      "position_m": [
+        -219,
+        -38,
+        5.6
+      ],
+      "target_m": [
+        -92,
+        -15,
+        19
+      ],
+      "focal_length_mm": 24
+    },
+    {
+      "id": "YardAerial",
+      "name": "yard_inspection_view",
+      "position_m": [
+        -203,
+        -201,
+        47
+      ],
+      "target_m": [
+        -37,
+        -72,
+        9
+      ],
+      "focal_length_mm": 30
+    },
+    {
+      "id": "BerthView",
+      "name": "berth_view_from_basin",
+      "position_m": [
+        121,
+        151,
+        38
+      ],
+      "target_m": [
+        17,
+        -16,
+        24
+      ],
+      "focal_length_mm": 27
+    }
+  ]
+}

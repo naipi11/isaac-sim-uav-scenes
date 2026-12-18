@@ -1,0 +1,41 @@
+{
+  "name": "NTNU ARL-Robot-1",
+  "motor_positions_m": [
+    [
+      -0.14287405564256572,
+      -0.1252302812782749,
+      0.03866004600053825
+    ],
+    [
+      0.11598173856550144,
+      0.13013568402565537,
+      -0.017986286185163916
+    ],
+    [
+      0.11577445158815877,
+      -0.13032014272631973,
+      -0.01798628617597274
+    ],
+    [
+      -0.1426745480029927,
+      0.12545771820084436,
+      0.03866004599036352
+    ]
+  ],
+  "triangle_count": 368635,
+  "mesh_material_group_count": 124,
+  "original_mass_kg": 1.24,
+  "original_principal_inertia_kg_m2": [
+    0.013,
+    0.014,
+    0.013
+  ],
+  "official_asset_root": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/Robots/NTNU/ARL-Robot-1/",
+  "original_file_sha256": {
+    "arl_robot_1.usd": "8de2ffbc26a2bdbd82d741678f7aa9e47ea58a200170c9f9c776e8addd5b9a75",
+    "configuration\\arl_robot_1_base.usd": "cc3892709f567a2ad19f1de83a8204504391f48e3db803f9a1f847790f65e86a",
+    "configuration\\arl_robot_1_physics.usd": "1ecab07a4a7ccf526f3cc2fd0a0aed3938cd01739bfcbf0082826c56cefbfd47",
+    "configuration\\arl_robot_1_robot.usd": "bda6c392b3fa9e886caf97c3e8cc0c8ff0181ba35971380359c7a7d28a645512",
+    "configuration\\arl_robot_1_sensor.usd": "452de32b4e52d79a407ee36e1820f32775baed844dedc7497378a9909664425c"
+  }
+}

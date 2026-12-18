@@ -1,0 +1,1643 @@
+{
+  "name": "NTNU ARL-Robot-1",
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "Official joints use +X forward and +Y left",
+  "triangle_count": 368635,
+  "vertex_count": 1106337,
+  "bounding_box_min_m": [
+    -0.268351,
+    -0.261678,
+    -0.099664
+  ],
+  "bounding_box_max_m": [
+    0.246904,
+    0.261574,
+    0.151567
+  ],
+  "body_mass_kg": 1.2,
+  "rotor_mass_kg": 0.01,
+  "total_mass_kg": 1.24,
+  "body_principal_inertia_kg_m2": [
+    0.013,
+    0.014,
+    0.013
+  ],
+  "visual_rotor_centers_m": [
+    {
+      "position": "rear_right",
+      "center_m": [
+        -0.142921,
+        -0.125432,
+        0.038432
+      ]
+    },
+    {
+      "position": "front_left",
+      "center_m": [
+        0.115886,
+        0.129952,
+        -0.017758
+      ]
+    },
+    {
+      "position": "front_right",
+      "center_m": [
+        0.115612,
+        -0.130191,
+        -0.017758
+      ]
+    },
+    {
+      "position": "rear_left",
+      "center_m": [
+        -0.142881,
+        0.125471,
+        0.038432
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "face_groups": "green_low_gloss_plastic_2",
+      "materials": "green_low_gloss_plastic_2",
+      "triangle_count": 744,
+      "diffuse_color": [
+        0.286275,
+        0.662745,
+        0.329412
+      ]
+    },
+    {
+      "face_groups": "black_soft_touch_plastic",
+      "materials": "black_soft_touch_plastic",
+      "triangle_count": 670,
+      "diffuse_color": [
+        0.101961,
+        0.101961,
+        0.101961
+      ]
+    },
+    {
+      "face_groups": "Material_0",
+      "materials": "Material_0",
+      "triangle_count": 9014,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "Material_00",
+      "materials": "Material_0",
+      "triangle_count": 3324,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "color_220",
+      "materials": "color_220",
+      "triangle_count": 8,
+      "diffuse_color": [
+        0.776471,
+        0.772549,
+        0.772549
+      ]
+    },
+    {
+      "face_groups": "color_218",
+      "materials": "color_218",
+      "triangle_count": 488,
+      "diffuse_color": [
+        0.627451,
+        0.627451,
+        0.627451
+      ]
+    },
+    {
+      "face_groups": "color_221",
+      "materials": "color_221",
+      "triangle_count": 2850,
+      "diffuse_color": [
+        0.909804,
+        0.678431,
+        0.137255
+      ]
+    },
+    {
+      "face_groups": "color_219",
+      "materials": "color_219",
+      "triangle_count": 196,
+      "diffuse_color": [
+        0.964706,
+        0.964706,
+        0.952941
+      ]
+    },
+    {
+      "face_groups": "color_222",
+      "materials": "color_222",
+      "triangle_count": 2,
+      "diffuse_color": [
+        0.25098,
+        0.654902,
+        0.407843
+      ]
+    },
+    {
+      "face_groups": "color_223",
+      "materials": "color_223",
+      "triangle_count": 156,
+      "diffuse_color": [
+        0.929412,
+        0.807843,
+        0.764706
+      ]
+    },
+    {
+      "face_groups": "color_224",
+      "materials": "color_224",
+      "triangle_count": 2,
+      "diffuse_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "face_groups": "Material_002",
+      "materials": "Material_002",
+      "triangle_count": 9014,
+      "diffuse_color": [
+        0.098039,
+        0.098039,
+        0.098039
+      ]
+    },
+    {
+      "face_groups": "Material_01",
+      "materials": "Material_0",
+      "triangle_count": 1372,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "blue_anodized_aluminum",
+      "materials": "Material_0",
+      "triangle_count": 8574,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "blue_anodized_aluminum0",
+      "materials": "Material_0",
+      "triangle_count": 8574,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "blue_anodized_aluminum1",
+      "materials": "Material_0",
+      "triangle_count": 16516,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "blue_anodized_aluminum2",
+      "materials": "Material_0",
+      "triangle_count": 2520,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "subset_",
+      "materials": "Material_0",
+      "triangle_count": 820,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "color_233",
+      "materials": "color_233",
+      "triangle_count": 3222,
+      "diffuse_color": [
+        0.529412,
+        0.54902,
+        0.54902
+      ]
+    },
+    {
+      "face_groups": "color_2330",
+      "materials": "color_233",
+      "triangle_count": 3222,
+      "diffuse_color": [
+        0.529412,
+        0.54902,
+        0.54902
+      ]
+    },
+    {
+      "face_groups": "Material_02",
+      "materials": "Material_0",
+      "triangle_count": 244,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_brass",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    },
+    {
+      "face_groups": "Material_03",
+      "materials": "Material_0",
+      "triangle_count": 3324,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "color_2200",
+      "materials": "color_220",
+      "triangle_count": 8,
+      "diffuse_color": [
+        0.776471,
+        0.772549,
+        0.772549
+      ]
+    },
+    {
+      "face_groups": "color_2180",
+      "materials": "color_218",
+      "triangle_count": 488,
+      "diffuse_color": [
+        0.627451,
+        0.627451,
+        0.627451
+      ]
+    },
+    {
+      "face_groups": "color_2210",
+      "materials": "color_221",
+      "triangle_count": 2850,
+      "diffuse_color": [
+        0.909804,
+        0.678431,
+        0.137255
+      ]
+    },
+    {
+      "face_groups": "color_2190",
+      "materials": "color_219",
+      "triangle_count": 196,
+      "diffuse_color": [
+        0.964706,
+        0.964706,
+        0.952941
+      ]
+    },
+    {
+      "face_groups": "color_2220",
+      "materials": "color_222",
+      "triangle_count": 2,
+      "diffuse_color": [
+        0.25098,
+        0.654902,
+        0.407843
+      ]
+    },
+    {
+      "face_groups": "color_2230",
+      "materials": "color_223",
+      "triangle_count": 156,
+      "diffuse_color": [
+        0.929412,
+        0.807843,
+        0.764706
+      ]
+    },
+    {
+      "face_groups": "color_2240",
+      "materials": "color_224",
+      "triangle_count": 2,
+      "diffuse_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "face_groups": "matte_brass0",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    },
+    {
+      "face_groups": "matte_brass1",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    },
+    {
+      "face_groups": "matte_brass2",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum0",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "color_19",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum1",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "Material_003",
+      "materials": "Material_003",
+      "triangle_count": 188,
+      "diffuse_color": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "face_groups": "color_190",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum2",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_brass3",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum3",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "Material_04",
+      "materials": "Material_0",
+      "triangle_count": 1372,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "Material_05",
+      "materials": "Material_0",
+      "triangle_count": 244,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "Material_005",
+      "materials": "Material_003",
+      "triangle_count": 188,
+      "diffuse_color": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum4",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum5",
+      "materials": "Material_0",
+      "triangle_count": 14501,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum6",
+      "materials": "Material_0",
+      "triangle_count": 42665,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "Material_007",
+      "materials": "Material_003",
+      "triangle_count": 800,
+      "diffuse_color": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum7",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum8",
+      "materials": "Material_0",
+      "triangle_count": 32180,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "black_low_gloss_plastic_5",
+      "materials": "black_soft_touch_plastic",
+      "triangle_count": 1300,
+      "diffuse_color": [
+        0.101961,
+        0.101961,
+        0.101961
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum9",
+      "materials": "Material_0",
+      "triangle_count": 3802,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "blue_anodized_aluminum3",
+      "materials": "Material_0",
+      "triangle_count": 8574,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum10",
+      "materials": "Material_0",
+      "triangle_count": 5742,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "clear_glass_1",
+      "materials": "Material_0",
+      "triangle_count": 2466,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "color_191",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "subset_0",
+      "materials": "dark_grey_medium_gloss_plastic",
+      "triangle_count": 3580,
+      "diffuse_color": [
+        0.298039,
+        0.298039,
+        0.298039
+      ]
+    },
+    {
+      "face_groups": "color_14",
+      "materials": "color_14",
+      "triangle_count": 850,
+      "diffuse_color": [
+        0.25098,
+        0.25098,
+        0.25098
+      ]
+    },
+    {
+      "face_groups": "color_15",
+      "materials": "color_19",
+      "triangle_count": 368,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "color_17",
+      "materials": "color_224",
+      "triangle_count": 4089,
+      "diffuse_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "face_groups": "color_16",
+      "materials": "color_16",
+      "triangle_count": 77,
+      "diffuse_color": [
+        1.0,
+        0.317647,
+        0.317647
+      ]
+    },
+    {
+      "face_groups": "color",
+      "materials": "Material_002",
+      "triangle_count": 9014,
+      "diffuse_color": [
+        0.098039,
+        0.098039,
+        0.098039
+      ]
+    },
+    {
+      "face_groups": "color_192",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum11",
+      "materials": "Material_0",
+      "triangle_count": 7384,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "Material_06",
+      "materials": "Material_0",
+      "triangle_count": 1372,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_brass4",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    },
+    {
+      "face_groups": "matte_brass5",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    },
+    {
+      "face_groups": "Material_009",
+      "materials": "Material_003",
+      "triangle_count": 800,
+      "diffuse_color": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "face_groups": "color_21",
+      "materials": "color_224",
+      "triangle_count": 342,
+      "diffuse_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "face_groups": "color_22",
+      "materials": "color_22",
+      "triangle_count": 96,
+      "diffuse_color": [
+        0.866667,
+        0.909804,
+        1.0
+      ]
+    },
+    {
+      "face_groups": "color_23",
+      "materials": "color_23",
+      "triangle_count": 1268,
+      "diffuse_color": [
+        0.501961,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum12",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "green_low_gloss_plastic_3",
+      "materials": "green_low_gloss_plastic_2",
+      "triangle_count": 1716,
+      "diffuse_color": [
+        0.286275,
+        0.662745,
+        0.329412
+      ]
+    },
+    {
+      "face_groups": "color_140",
+      "materials": "color_14",
+      "triangle_count": 850,
+      "diffuse_color": [
+        0.25098,
+        0.25098,
+        0.25098
+      ]
+    },
+    {
+      "face_groups": "color_150",
+      "materials": "color_19",
+      "triangle_count": 368,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "color_170",
+      "materials": "color_224",
+      "triangle_count": 4089,
+      "diffuse_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "face_groups": "color_160",
+      "materials": "color_16",
+      "triangle_count": 77,
+      "diffuse_color": [
+        1.0,
+        0.317647,
+        0.317647
+      ]
+    },
+    {
+      "face_groups": "Material_006",
+      "materials": "Material_003",
+      "triangle_count": 800,
+      "diffuse_color": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "face_groups": "color_141",
+      "materials": "color_14",
+      "triangle_count": 850,
+      "diffuse_color": [
+        0.25098,
+        0.25098,
+        0.25098
+      ]
+    },
+    {
+      "face_groups": "color_151",
+      "materials": "color_19",
+      "triangle_count": 368,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "color_171",
+      "materials": "color_224",
+      "triangle_count": 4089,
+      "diffuse_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "face_groups": "color_161",
+      "materials": "color_16",
+      "triangle_count": 77,
+      "diffuse_color": [
+        1.0,
+        0.317647,
+        0.317647
+      ]
+    },
+    {
+      "face_groups": "color_142",
+      "materials": "color_14",
+      "triangle_count": 850,
+      "diffuse_color": [
+        0.25098,
+        0.25098,
+        0.25098
+      ]
+    },
+    {
+      "face_groups": "color_152",
+      "materials": "color_19",
+      "triangle_count": 368,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "color_172",
+      "materials": "color_224",
+      "triangle_count": 4089,
+      "diffuse_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "face_groups": "color_162",
+      "materials": "color_16",
+      "triangle_count": 77,
+      "diffuse_color": [
+        1.0,
+        0.317647,
+        0.317647
+      ]
+    },
+    {
+      "face_groups": "Material_008",
+      "materials": "Material_003",
+      "triangle_count": 800,
+      "diffuse_color": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum13",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum14",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "green_low_gloss_plastic_20",
+      "materials": "green_low_gloss_plastic_2",
+      "triangle_count": 744,
+      "diffuse_color": [
+        0.286275,
+        0.662745,
+        0.329412
+      ]
+    },
+    {
+      "face_groups": "color_25",
+      "materials": "color_19",
+      "triangle_count": 1876,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum15",
+      "materials": "Material_0",
+      "triangle_count": 2094,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "Material_07",
+      "materials": "Material_0",
+      "triangle_count": 9014,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum16",
+      "materials": "Material_0",
+      "triangle_count": 2730,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "green_low_gloss_plastic",
+      "materials": "green_low_gloss_plastic",
+      "triangle_count": 1136,
+      "diffuse_color": [
+        0.089496,
+        0.207189,
+        0.102982
+      ]
+    },
+    {
+      "face_groups": "color_2331",
+      "materials": "color_233",
+      "triangle_count": 3222,
+      "diffuse_color": [
+        0.529412,
+        0.54902,
+        0.54902
+      ]
+    },
+    {
+      "face_groups": "Material_001",
+      "materials": "Material_003",
+      "triangle_count": 188,
+      "diffuse_color": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "face_groups": "green_low_gloss_plastic0",
+      "materials": "green_low_gloss_plastic",
+      "triangle_count": 1136,
+      "diffuse_color": [
+        0.089496,
+        0.207189,
+        0.102982
+      ]
+    },
+    {
+      "face_groups": "matte_aluminum17",
+      "materials": "Material_0",
+      "triangle_count": 5268,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "color_193",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "color_244",
+      "materials": "color_244",
+      "triangle_count": 2622,
+      "diffuse_color": [
+        0.0,
+        0.745098,
+        0.921569
+      ]
+    },
+    {
+      "face_groups": "black_low_gloss_plastic",
+      "materials": "black_soft_touch_plastic",
+      "triangle_count": 2520,
+      "diffuse_color": [
+        0.101961,
+        0.101961,
+        0.101961
+      ]
+    },
+    {
+      "face_groups": "color_194",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "color_195",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "color_196",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "Material_08",
+      "materials": "Material_0",
+      "triangle_count": 268,
+      "diffuse_color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_groups": "matte_brass6",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    },
+    {
+      "face_groups": "white_low_gloss_plastic_1",
+      "materials": "color_224",
+      "triangle_count": 10,
+      "diffuse_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "face_groups": "black_low_gloss_plastic_4",
+      "materials": "black_soft_touch_plastic",
+      "triangle_count": 10,
+      "diffuse_color": [
+        0.101961,
+        0.101961,
+        0.101961
+      ]
+    },
+    {
+      "face_groups": "green_high_gloss_plastic",
+      "materials": "green_low_gloss_plastic_2",
+      "triangle_count": 224,
+      "diffuse_color": [
+        0.286275,
+        0.662745,
+        0.329412
+      ]
+    },
+    {
+      "face_groups": "color_197",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "color_250",
+      "materials": "color_19",
+      "triangle_count": 1876,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "color_198",
+      "materials": "color_19",
+      "triangle_count": 1336,
+      "diffuse_color": [
+        0.752941,
+        0.752941,
+        0.752941
+      ]
+    },
+    {
+      "face_groups": "brushed_steel",
+      "materials": "brushed_steel",
+      "triangle_count": 3096,
+      "diffuse_color": [
+        0.501961,
+        0.501961,
+        0.501961
+      ]
+    },
+    {
+      "face_groups": "subset_1",
+      "materials": "Material",
+      "triangle_count": 4924,
+      "diffuse_color": [
+        0.09,
+        0.09,
+        0.09
+      ]
+    },
+    {
+      "face_groups": "dark_grey_medium_gloss_plastic",
+      "materials": "dark_grey_medium_gloss_plastic",
+      "triangle_count": 538,
+      "diffuse_color": [
+        0.298039,
+        0.298039,
+        0.298039
+      ]
+    },
+    {
+      "face_groups": "color_121",
+      "materials": "color_121",
+      "triangle_count": 37603,
+      "diffuse_color": [
+        0.968627,
+        0.878431,
+        0.6
+      ]
+    },
+    {
+      "face_groups": "color_123",
+      "materials": "color_123",
+      "triangle_count": 192,
+      "diffuse_color": [
+        0.792157,
+        0.819608,
+        0.933333
+      ]
+    },
+    {
+      "face_groups": "color_122",
+      "materials": "color_14",
+      "triangle_count": 848,
+      "diffuse_color": [
+        0.25098,
+        0.25098,
+        0.25098
+      ]
+    },
+    {
+      "face_groups": "dark_grey_satin_finish_plastic",
+      "materials": "dark_grey_medium_gloss_plastic",
+      "triangle_count": 2760,
+      "diffuse_color": [
+        0.298039,
+        0.298039,
+        0.298039
+      ]
+    },
+    {
+      "face_groups": "matte_brass7",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    },
+    {
+      "face_groups": "Material_004",
+      "materials": "Material_003",
+      "triangle_count": 188,
+      "diffuse_color": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "face_groups": "matte_brass8",
+      "materials": "matte_brass",
+      "triangle_count": 160,
+      "diffuse_color": [
+        0.94902,
+        0.760784,
+        0.180392
+      ]
+    }
+  ],
+  "physics": [
+    {
+      "path": "/lmf2/base_link",
+      "type": "Xform",
+      "physics:angularVelocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physics:centerOfMass": [
+        -Infinity,
+        -Infinity,
+        -Infinity
+      ],
+      "physics:density": 0.0,
+      "physics:diagonalInertia": [
+        0.013000000268220901,
+        0.014000000432133675,
+        0.013000000268220901
+      ],
+      "physics:kinematicEnabled": false,
+      "physics:mass": 1.2000000476837158,
+      "physics:principalAxes": "(1, 0, 0, 0)",
+      "physics:rigidBodyEnabled": true,
+      "physics:startsAsleep": false,
+      "physics:velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xformOp:orient": "(1, 0, 0, 0)",
+      "xformOp:scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "xformOp:translate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "path": "/lmf2/back_left_prop",
+      "type": "Xform",
+      "physics:angularVelocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physics:centerOfMass": [
+        -Infinity,
+        -Infinity,
+        -Infinity
+      ],
+      "physics:density": 0.0,
+      "physics:diagonalInertia": [
+        9.999999974752427e-07,
+        9.999999974752427e-07,
+        9.999999974752427e-07
+      ],
+      "physics:kinematicEnabled": false,
+      "physics:mass": 0.009999999776482582,
+      "physics:principalAxes": "(1, 0, 0, 0)",
+      "physics:rigidBodyEnabled": true,
+      "physics:startsAsleep": false,
+      "physics:velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xformOp:orient": "(1, 0, 0, 0)",
+      "xformOp:scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "xformOp:translate": [
+        -0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ]
+    },
+    {
+      "path": "/lmf2/joints/base_link_to_back_left_prop",
+      "type": "PhysicsFixedJoint",
+      "physics:breakForce": 3.4028234663852886e+38,
+      "physics:breakTorque": 3.4028234663852886e+38,
+      "physics:collisionEnabled": false,
+      "physics:excludeFromArticulation": false,
+      "physics:jointEnabled": true,
+      "physics:JointEquivalentInertia": 0.00028278070385567844,
+      "physics:localPos0": [
+        -0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ],
+      "physics:localPos1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physics:localRot0": "(1, 0, 0, 0)",
+      "physics:localRot1": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/lmf2/joints/base_link_to_back_right_prop",
+      "type": "PhysicsFixedJoint",
+      "physics:breakForce": 3.4028234663852886e+38,
+      "physics:breakTorque": 3.4028234663852886e+38,
+      "physics:collisionEnabled": false,
+      "physics:excludeFromArticulation": false,
+      "physics:jointEnabled": true,
+      "physics:JointEquivalentInertia": 0.00028278070385567844,
+      "physics:localPos0": [
+        -0.10000000149011612,
+        -0.10000000149011612,
+        0.0
+      ],
+      "physics:localPos1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physics:localRot0": "(1, 0, 0, 0)",
+      "physics:localRot1": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/lmf2/joints/base_link_to_front_left_prop",
+      "type": "PhysicsFixedJoint",
+      "physics:breakForce": 3.4028234663852886e+38,
+      "physics:breakTorque": 3.4028234663852886e+38,
+      "physics:collisionEnabled": false,
+      "physics:excludeFromArticulation": false,
+      "physics:jointEnabled": true,
+      "physics:JointEquivalentInertia": 0.00028278070385567844,
+      "physics:localPos0": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ],
+      "physics:localPos1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physics:localRot0": "(1, 0, 0, 0)",
+      "physics:localRot1": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/lmf2/joints/base_link_to_front_right_prop",
+      "type": "PhysicsFixedJoint",
+      "physics:breakForce": 3.4028234663852886e+38,
+      "physics:breakTorque": 3.4028234663852886e+38,
+      "physics:collisionEnabled": false,
+      "physics:excludeFromArticulation": false,
+      "physics:jointEnabled": true,
+      "physics:JointEquivalentInertia": 0.00028278070385567844,
+      "physics:localPos0": [
+        0.10000000149011612,
+        -0.10000000149011612,
+        0.0
+      ],
+      "physics:localPos1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physics:localRot0": "(1, 0, 0, 0)",
+      "physics:localRot1": "(1, 0, 0, 0)"
+    },
+    {
+      "path": "/lmf2/back_right_prop",
+      "type": "Xform",
+      "physics:angularVelocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physics:centerOfMass": [
+        -Infinity,
+        -Infinity,
+        -Infinity
+      ],
+      "physics:density": 0.0,
+      "physics:diagonalInertia": [
+        9.999999974752427e-07,
+        9.999999974752427e-07,
+        9.999999974752427e-07
+      ],
+      "physics:kinematicEnabled": false,
+      "physics:mass": 0.009999999776482582,
+      "physics:principalAxes": "(1, 0, 0, 0)",
+      "physics:rigidBodyEnabled": true,
+      "physics:startsAsleep": false,
+      "physics:velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xformOp:orient": "(1, 0, 0, 0)",
+      "xformOp:scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "xformOp:translate": [
+        -0.10000000149011612,
+        -0.10000000149011612,
+        0.0
+      ]
+    },
+    {
+      "path": "/lmf2/front_left_prop",
+      "type": "Xform",
+      "physics:angularVelocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physics:centerOfMass": [
+        -Infinity,
+        -Infinity,
+        -Infinity
+      ],
+      "physics:density": 0.0,
+      "physics:diagonalInertia": [
+        9.999999974752427e-07,
+        9.999999974752427e-07,
+        9.999999974752427e-07
+      ],
+      "physics:kinematicEnabled": false,
+      "physics:mass": 0.009999999776482582,
+      "physics:principalAxes": "(1, 0, 0, 0)",
+      "physics:rigidBodyEnabled": true,
+      "physics:startsAsleep": false,
+      "physics:velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xformOp:orient": "(1, 0, 0, 0)",
+      "xformOp:scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "xformOp:translate": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.0
+      ]
+    },
+    {
+      "path": "/lmf2/front_right_prop",
+      "type": "Xform",
+      "physics:angularVelocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "physics:centerOfMass": [
+        -Infinity,
+        -Infinity,
+        -Infinity
+      ],
+      "physics:density": 0.0,
+      "physics:diagonalInertia": [
+        9.999999974752427e-07,
+        9.999999974752427e-07,
+        9.999999974752427e-07
+      ],
+      "physics:kinematicEnabled": false,
+      "physics:mass": 0.009999999776482582,
+      "physics:principalAxes": "(1, 0, 0, 0)",
+      "physics:rigidBodyEnabled": true,
+      "physics:startsAsleep": false,
+      "physics:velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xformOp:orient": "(1, 0, 0, 0)",
+      "xformOp:scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "xformOp:translate": [
+        0.10000000149011612,
+        -0.10000000149011612,
+        0.0
+      ]
+    }
+  ],
+  "files": {
+    "arl_inspection_airframe.usdc": {
+      "bytes": 13288471,
+      "sha256": "b61a5f75daa181f7d5a9fb635ea9e5fb78b6e985ae7f99b477e9f18083168030"
+    },
+    "official_asset/arl_robot_1.usd": {
+      "bytes": 1459,
+      "sha256": "8de2ffbc26a2bdbd82d741678f7aa9e47ea58a200170c9f9c776e8addd5b9a75"
+    },
+    "official_asset/LICENSE": {
+      "bytes": 1513,
+      "sha256": "297161f5a4f59673fbc2bb245a20023dd3f4ce156f0249fa3431b9a25c70174e"
+    },
+    "meshes/original_airframe.mtl": {
+      "bytes": 1893,
+      "sha256": "6b05c48ff9dd017871bee4214dd506682c1a5dafd2149b43472097e7a82bc50d"
+    },
+    "meshes/original_airframe.obj": {
+      "bytes": 43236574,
+      "sha256": "4861933b349a73b994d87a2e466de94923ffebe4bd1896fdb62341228a51ff39"
+    },
+    "meshes/separated_rotors.mtl": {
+      "bytes": 1893,
+      "sha256": "6b05c48ff9dd017871bee4214dd506682c1a5dafd2149b43472097e7a82bc50d"
+    },
+    "meshes/separated_rotors.obj": {
+      "bytes": 43238417,
+      "sha256": "7f8c0f804e4ab2746ad6ff7e49d4953a9bd4f698a96800d090cf674647481697"
+    },
+    "official_asset/configuration/arl_robot_1_base.usd": {
+      "bytes": 22158164,
+      "sha256": "cc3892709f567a2ad19f1de83a8204504391f48e3db803f9a1f847790f65e86a"
+    },
+    "official_asset/configuration/arl_robot_1_physics.usd": {
+      "bytes": 2851,
+      "sha256": "1ecab07a4a7ccf526f3cc2fd0a0aed3938cd01739bfcbf0082826c56cefbfd47"
+    },
+    "official_asset/configuration/arl_robot_1_robot.usd": {
+      "bytes": 1514,
+      "sha256": "bda6c392b3fa9e886caf97c3e8cc0c8ff0181ba35971380359c7a7d28a645512"
+    },
+    "official_asset/configuration/arl_robot_1_sensor.usd": {
+      "bytes": 644,
+      "sha256": "452de32b4e52d79a407ee36e1820f32775baed844dedc7497378a9909664425c"
+    }
+  }
+}

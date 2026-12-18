@@ -1,0 +1,101 @@
+#usda 1.0
+(
+    "Assembly entry for four quay cranes and three rubber-tired yard cranes. Every machine remains an independently referenceable asset."
+    defaultPrim = "LiftingEquipment"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "LiftingEquipment" (
+    customData = {
+        string coordinateFrame = "Right-handed ENU; X east, Y north, Z up; meter"
+    }
+    displayName = "container terminal lifting equipment"
+)
+{
+    def Scope "Materials"
+    {
+    }
+
+    def Scope "Structure"
+    {
+    }
+
+    def Scope "Details"
+    {
+    }
+
+    def Scope "Rigging"
+    {
+    }
+
+    def Scope "QuayCranes"
+    {
+        def Xform "QuayCrane_01" (
+            displayName = "quay crane 01"
+            prepend references = @assets/quay_cranes/quay_crane_01.usda@
+        )
+        {
+            double3 xformOp:translate = (-157, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "QuayCrane_02" (
+            displayName = "quay crane 02"
+            prepend references = @assets/quay_cranes/quay_crane_02.usda@
+        )
+        {
+            double3 xformOp:translate = (-88, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "QuayCrane_03" (
+            displayName = "quay crane 03"
+            prepend references = @assets/quay_cranes/quay_crane_03.usda@
+        )
+        {
+            double3 xformOp:translate = (-19, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "QuayCrane_04" (
+            displayName = "quay crane 04 with raised boom"
+            prepend references = @assets/quay_cranes/quay_crane_04.usda@
+        )
+        {
+            double3 xformOp:translate = (54, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Scope "YardCranes"
+    {
+        def Xform "RubberTyredGantry_01" (
+            displayName = "rubber-tired yard crane 01"
+            prepend references = @assets/yard_cranes/yard_crane_01.usda@
+        )
+        {
+            double3 xformOp:translate = (-80, -60, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "RubberTyredGantry_02" (
+            displayName = "rubber-tired yard crane 02"
+            prepend references = @assets/yard_cranes/yard_crane_02.usda@
+        )
+        {
+            double3 xformOp:translate = (80, -109, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "RubberTyredGantry_03" (
+            displayName = "rubber-tired yard crane 03"
+            prepend references = @assets/yard_cranes/yard_crane_03.usda@
+        )
+        {
+            double3 xformOp:translate = (0, -158, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}
+

@@ -1,0 +1,181 @@
+{
+  "interface_version": "under_bridge_inspection_route/v1",
+  "route_id": "inspection_bridge_two_pier_lateral_longitudinal_pass",
+  "purpose": "Static geometry test for civilian bridge visual inspection. Not operational authorization or a construction plan.",
+  "coordinate_system": "local right-handed ENU frame",
+  "units": "m",
+  "axis_convention": {
+    "X": "east, along the bridge axis",
+    "Y": "north, left of travel along +X",
+    "Z": "vertical up",
+    "right_handed_rule": "X cross Y = Z"
+  },
+  "origin_m": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "cruise_speed_m_s": 0.5,
+  "uav_safety_envelope": {
+    "shape": "sphere",
+    "radius_m": 0.5,
+    "meaning": "Checked with a 1 m diameter spherical body envelope. Positive clearance means the envelope does not intersect static colliders."
+  },
+  "line_of_sight_scale": {
+    "longitudinal_corridor_length_m": 134.0,
+    "pier_lateral_clearance_m": 3.2,
+    "notes": "The route center runs from X=5 m to X=139 m along the north side at Y=+4.8 m beneath both pier positions. The cap beams are above the route at Z=8.5 m."
+  },
+  "waypoints": [
+    {
+      "index": 1,
+      "name": "entry",
+      "position_m": {
+        "x": 5.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 2,
+      "name": "west_span_inspection",
+      "position_m": {
+        "x": 24.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 3,
+      "name": "before_first_pier",
+      "position_m": {
+        "x": 44.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 4,
+      "name": "near_before_first_pier",
+      "position_m": {
+        "x": 46.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 5,
+      "name": "near_after_first_pier",
+      "position_m": {
+        "x": 50.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 6,
+      "name": "midspan",
+      "position_m": {
+        "x": 72.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 7,
+      "name": "near_before_second_pier",
+      "position_m": {
+        "x": 94.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 8,
+      "name": "near_after_second_pier",
+      "position_m": {
+        "x": 98.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 9,
+      "name": "east_span_inspection",
+      "position_m": {
+        "x": 120.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "index": 10,
+      "name": "exit",
+      "position_m": {
+        "x": 139.0,
+        "y": 4.8,
+        "z": 8.5
+      },
+      "heading_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ]
+}

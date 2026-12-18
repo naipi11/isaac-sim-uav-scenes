@@ -1,0 +1,112 @@
+{
+  "format": "civilian_quadcopter_reference_parameters/v1",
+  "model_name": "small_under_bridge_inspection_quadcopter_reference",
+  "status": "Engineering assumptions for Isaac Sim scene and interface checks. Not aircraft certification data, airworthiness documentation, or flight authorization.",
+  "unit_system": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "force": "N",
+    "moment_of_inertia": "kg·m²",
+    "velocity": "m/s",
+    "angular_velocity": "rad/s"
+  },
+  "coordinate_conventions": {
+    "world_frame": "Right-handed, Z up, using the composed scene's metric Z-up frame.",
+    "body_frame": "X forward, Y left, Z up.",
+    "quaternion_order": "Isaac Core API uses w,x,y,z. Heading quaternions in the bridge route use x,y,z,w and must be converted explicitly."
+  },
+  "mass_kg": 1.5,
+  "body_extent_m": {
+    "length_x_m": 0.2,
+    "width_y_m": 0.16,
+    "height_z_m": 0.06
+  },
+  "rotors": {
+    "count": 4,
+    "configuration": "X",
+    "motor_diagonal_spacing_m": 0.45,
+    "rotor_diameter_m": 0.254,
+    "blade_thickness_m": 0.0024,
+    "motor_centers_m": [
+      [
+        0.159099,
+        0.159099,
+        0.018
+      ],
+      [
+        -0.159099,
+        0.159099,
+        0.018
+      ],
+      [
+        -0.159099,
+        -0.159099,
+        0.018
+      ],
+      [
+        0.159099,
+        -0.159099,
+        0.018
+      ]
+    ],
+    "rotor_disk_span_m": 0.5722
+  },
+  "mass_distribution_estimate": {
+    "center_of_mass_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "principal_inertia_kg_m2": [
+      0.018,
+      0.018,
+      0.032
+    ],
+    "engineering_assumption": "Simplified lumped-mass estimate for a 1.5 kg airframe, battery, and camera payload. Not derived from CAD mass properties or system identification."
+  },
+  "reference_propulsion": {
+    "max_total_thrust_n": 24.0,
+    "hover_total_thrust_n": 14.715,
+    "hover_thrust_per_motor_n": 3.67875,
+    "max_thrust_to_weight": 1.631,
+    "engineering_assumption": "For parameter review only. This scene does not model motors, rotor aerodynamics, thrust curves, or an attitude controller."
+  },
+  "sensors": {
+    "forward_camera_prim": "/World/InspectionCamera",
+    "camera_products": [
+      "rgb",
+      "distance_to_image_plane"
+    ],
+    "resolution_hw_px": [
+      120,
+      160
+    ],
+    "frame_count": 1,
+    "readout": "Isaac Sim 6.2 RTX CameraSensor, reading RGB and distance to the image plane in the camera frame.",
+    "camera_pose_source": "Uses the existing InspectionCamera prim in the composed scene and does not rewrite its USD pose."
+  },
+  "minimal_dynamics_check": {
+    "model": "Single rigid-body free fall with Isaac PhysX gravity only.",
+    "steps": 30,
+    "physics_step_s": 0.008333333333333333,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "expected_final_velocity_m_s": [
+      0.0,
+      0.0,
+      -2.4525
+    ],
+    "semi_implicit_euler_drop_m": 0.3168375,
+    "expected_check": "Final Z velocity is downward and finite. Final Z displacement stays within 0.08 m of the semi-implicit Euler gravity prediction. Position and velocity fields use SI units."
+  },
+  "explicitly_not_modeled": [
+    "PX4, ROS 2 bridging, external commands, and flight-controller startup.",
+    "Motor speed, blade aerodynamics, thrust allocation, attitude control, and closed-loop navigation.",
+    "Aerodynamic drag, ground effect, wind, blade collision, real battery fade, and sensor noise."
+  ]
+}

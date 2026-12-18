@@ -1,0 +1,475 @@
+{
+  "format": "bridge_parameter_configuration/v1",
+  "scene": {
+    "name": "original_three_span_concrete_highway_inspection_bridge",
+    "length_unit": "m",
+    "freecad_length_unit": "mm",
+    "coordinate_system": {
+      "X": "east, along the bridge axis",
+      "Y": "north, left of travel along +X",
+      "Z": "vertical up",
+      "right_handed_rule": "X cross Y = Z"
+    },
+    "origin_note": "Ground projection of the west deck-end centerline. The deck spans X=0 to X=144, the centerline is Y=0, and the ground is Z=0."
+  },
+  "parameters": {
+    "span_count": 3,
+    "span_lengths_m": [
+      48.0,
+      48.0,
+      48.0
+    ],
+    "bridge_axis_length_m": 144.0,
+    "deck_width_m": 13.0,
+    "deck_top_z_m": 15.0,
+    "deck_thickness_m": 0.35,
+    "deck_bottom_z_m": 14.65,
+    "girder_count": 3,
+    "girder_center_y_m": [
+      -4.0,
+      0.0,
+      4.0
+    ],
+    "girder_width_m": 0.9,
+    "girder_height_m": 2.7,
+    "girder_bottom_z_m": 11.95,
+    "pier_center_x_m": [
+      48.0,
+      96.0
+    ],
+    "pier_width_x_m": 3.6,
+    "pier_width_y_m": 3.2,
+    "cap_beam_bottom_z_m": 10.2,
+    "cap_beam_top_z_m": 11.95,
+    "inspection_envelope_radius_m": 0.5
+  },
+  "engineering_assumptions": {
+    "bridge_type": "conceptual three-span concrete highway girder bridge",
+    "span_arrangement_m": "48+48+48",
+    "deck_width_note": "13 m conceptual total width, including two lanes and shoulders",
+    "structural_dimension_note": "The 2.7 m girder depth and pier and cap-beam sizes are nominal dimensions for visualization and static collision. They are not as-built dimensions or structural calculations."
+  },
+  "components": [
+    {
+      "component_id": "BridgeDeckSlab",
+      "USD Prim ID": "BridgeDeckSlab",
+      "previous_usd_prim_id": "BridgeDeckSlab",
+      "name": "bridge_deck",
+      "category": "deck",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        72.0,
+        0.0,
+        14.825
+      ],
+      "size_m": [
+        144.0,
+        13.0,
+        0.35
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.66,
+        0.68,
+        0.7
+      ]
+    },
+    {
+      "component_id": "SouthGirder",
+      "USD Prim ID": "SouthGirder",
+      "previous_usd_prim_id": "SouthGirder",
+      "name": "south_girder",
+      "category": "girder",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        72.0,
+        -4.0,
+        13.3
+      ],
+      "size_m": [
+        144.0,
+        0.9,
+        2.7
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.62,
+        0.64,
+        0.66
+      ]
+    },
+    {
+      "component_id": "CenterGirder",
+      "USD Prim ID": "CenterGirder",
+      "previous_usd_prim_id": "CenterGirder",
+      "name": "center_girder",
+      "category": "girder",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        72.0,
+        0.0,
+        13.3
+      ],
+      "size_m": [
+        144.0,
+        0.9,
+        2.7
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.62,
+        0.64,
+        0.66
+      ]
+    },
+    {
+      "component_id": "NorthGirder",
+      "USD Prim ID": "NorthGirder",
+      "previous_usd_prim_id": "NorthGirder",
+      "name": "north_girder",
+      "category": "girder",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        72.0,
+        4.0,
+        13.3
+      ],
+      "size_m": [
+        144.0,
+        0.9,
+        2.7
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.62,
+        0.64,
+        0.66
+      ]
+    },
+    {
+      "component_id": "SouthBarrier",
+      "USD Prim ID": "SouthBarrier",
+      "previous_usd_prim_id": "SouthBarrier",
+      "name": "south_concrete_barrier",
+      "category": "barrier",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        72.0,
+        -6.3,
+        15.55
+      ],
+      "size_m": [
+        144.0,
+        0.4,
+        1.1
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.72,
+        0.73,
+        0.74
+      ]
+    },
+    {
+      "component_id": "NorthBarrier",
+      "USD Prim ID": "NorthBarrier",
+      "previous_usd_prim_id": "NorthBarrier",
+      "name": "north_concrete_barrier",
+      "category": "barrier",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        72.0,
+        6.3,
+        15.55
+      ],
+      "size_m": [
+        144.0,
+        0.4,
+        1.1
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.72,
+        0.73,
+        0.74
+      ]
+    },
+    {
+      "component_id": "WestAbutmentFoundation",
+      "USD Prim ID": "WestAbutmentFoundation",
+      "previous_usd_prim_id": "WestAbutmentFoundation",
+      "name": "west_abutment_foundation",
+      "category": "abutment_foundation",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        -0.5,
+        0.0,
+        0.6
+      ],
+      "size_m": [
+        5.0,
+        14.0,
+        1.2
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.58,
+        0.6,
+        0.62
+      ]
+    },
+    {
+      "component_id": "WestAbutmentWall",
+      "USD Prim ID": "WestAbutmentWall",
+      "previous_usd_prim_id": "WestAbutmentWall",
+      "name": "west_abutment_body",
+      "category": "abutment",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        -0.5,
+        0.0,
+        6.575
+      ],
+      "size_m": [
+        3.0,
+        14.0,
+        10.75
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.64,
+        0.66,
+        0.68
+      ]
+    },
+    {
+      "component_id": "EastAbutmentFoundation",
+      "USD Prim ID": "EastAbutmentFoundation",
+      "previous_usd_prim_id": "EastAbutmentFoundation",
+      "name": "east_abutment_foundation",
+      "category": "abutment_foundation",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        144.5,
+        0.0,
+        0.6
+      ],
+      "size_m": [
+        5.0,
+        14.0,
+        1.2
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.58,
+        0.6,
+        0.62
+      ]
+    },
+    {
+      "component_id": "EastAbutmentWall",
+      "USD Prim ID": "EastAbutmentWall",
+      "previous_usd_prim_id": "EastAbutmentWall",
+      "name": "east_abutment_body",
+      "category": "abutment",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        144.5,
+        0.0,
+        6.575
+      ],
+      "size_m": [
+        3.0,
+        14.0,
+        10.75
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.64,
+        0.66,
+        0.68
+      ]
+    },
+    {
+      "component_id": "Pier1Footing",
+      "USD Prim ID": "Pier1Footing",
+      "previous_usd_prim_id": "Pier1Footing",
+      "name": "first_pier_footing",
+      "category": "foundation",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        48.0,
+        0.0,
+        0.6
+      ],
+      "size_m": [
+        9.0,
+        9.0,
+        1.2
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.56,
+        0.58,
+        0.6
+      ]
+    },
+    {
+      "component_id": "Pier1Column",
+      "USD Prim ID": "Pier1Column",
+      "previous_usd_prim_id": "Pier1Column",
+      "name": "first_pier_column",
+      "category": "pier_column",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        48.0,
+        0.0,
+        5.7
+      ],
+      "size_m": [
+        3.6,
+        3.2,
+        9.0
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.63,
+        0.65,
+        0.67
+      ]
+    },
+    {
+      "component_id": "Pier1Cap",
+      "USD Prim ID": "Pier1Cap",
+      "previous_usd_prim_id": "Pier1Cap",
+      "name": "first_pier_cap_beam",
+      "category": "cap_beam",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        48.0,
+        0.0,
+        11.075
+      ],
+      "size_m": [
+        2.8,
+        14.5,
+        1.75
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.6,
+        0.62,
+        0.64
+      ]
+    },
+    {
+      "component_id": "Pier2Footing",
+      "USD Prim ID": "Pier2Footing",
+      "previous_usd_prim_id": "Pier2Footing",
+      "name": "second_pier_footing",
+      "category": "foundation",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        96.0,
+        0.0,
+        0.6
+      ],
+      "size_m": [
+        9.0,
+        9.0,
+        1.2
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.56,
+        0.58,
+        0.6
+      ]
+    },
+    {
+      "component_id": "Pier2Column",
+      "USD Prim ID": "Pier2Column",
+      "previous_usd_prim_id": "Pier2Column",
+      "name": "second_pier_column",
+      "category": "pier_column",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        96.0,
+        0.0,
+        5.7
+      ],
+      "size_m": [
+        3.6,
+        3.2,
+        9.0
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.63,
+        0.65,
+        0.67
+      ]
+    },
+    {
+      "component_id": "Pier2Cap",
+      "USD Prim ID": "Pier2Cap",
+      "previous_usd_prim_id": "Pier2Cap",
+      "name": "second_pier_cap_beam",
+      "category": "cap_beam",
+      "geometry": "axis_aligned_box",
+      "center_m": [
+        96.0,
+        0.0,
+        11.075
+      ],
+      "size_m": [
+        2.8,
+        14.5,
+        1.75
+      ],
+      "material": "concrete",
+      "physics_collision": true,
+      "render": true,
+      "display_color_srgb": [
+        0.6,
+        0.62,
+        0.64
+      ]
+    }
+  ],
+  "notes": [
+    "All solids are axis-aligned boxes with nominal outer dimensions. Reinforcement, prestressing, construction joints, bearings, pavement detail, and barrier openings are not modeled.",
+    "Each USD component uses a same-size Cube for both rendering and static collision.",
+    "The scene is only for Isaac Sim navigation and collision testing. It does not represent a real bridge, construction drawings, or structural verification."
+  ]
+}
