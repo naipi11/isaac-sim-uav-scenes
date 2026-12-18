@@ -1,0 +1,23 @@
+NTNU ARL-Robot-1 无人机模型
+
+这是当前码头 Isaac Sim 前台实际加载的机体，不是大疆 M350。场景脚本把 ARL巡检机体.usdc 引用到无人机节点。官方原文件来自 Isaac Sim 6.2 收录的 NTNU 模型，网格、26 个纯色材质和物理参数都嵌在 USD 里，没有外部贴图。
+
+来源
+- NVIDIA Isaac Sim 6.2 空中机器人资产：https://docs.isaacsim.omniverse.nvidia.com/6.2.0/assets/usd_assets_robots_aerial.html
+- 官方文件目录：https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/Robots/NTNU/ARL-Robot-1/
+- 原机器人项目：https://github.com/ntnu-arl/robot_model
+- 许可证：BSD 3-Clause，版权 2025 NTNU Autonomous Robots Lab，全文在 官方机体/LICENSE。再分发时保留该许可证。OmniPBR.mdl 是 Isaac / Omniverse 的着色器名，不包含在这个包里。
+
+目录
+- 官方机体：可直接作为 Isaac 引用根。入口是 arl_robot_1.usd，默认根节点 /lmf2，单位米，Z 轴向上。
+- ARL巡检机体.usdc：码头前台正在用的版本。四副桨从机身网格里按原面拆出，绕各自桨心的 Z 轴。它用相对路径引用 官方机体/configuration/arl_robot_1_base.usd，两个文件必须保持现在的相对位置。
+- 通用网格/原始整机.obj：整机三角网格，按材质分组，给 Blender、MeshLab 或其他非 USD 项目。
+- 通用网格/桨已分开.obj：桨和机身分开，对象名带前左、前右、后左、后右。
+- 模型清单.json：包围盒、质量、惯量、视觉桨心、材质颜色和文件散列。
+
+坐标和物理
+- 单位米，Z 向上。官方关节把 +X 当前、+Y 当左。
+- 机身刚体 1.20 千克，主惯量 0.013、0.014、0.013。四副桨各 0.01 千克，合计 1.24 千克。
+- 官方关节把四副桨放在 X、Y 各正负 0.10 米、高度 0 的位置，这是物理占位，不是桨毂几何中心。
+- 视觉桨心以几何中心为准，写在模型清单.json。后桨大约高 0.039 米，前桨大约低 0.018 米。
+- 原始网格是一个整体，368635 个三角面，124 个面组，26 个纯色材质。没有法线和贴图坐标，导入后让软件自动计算法线。

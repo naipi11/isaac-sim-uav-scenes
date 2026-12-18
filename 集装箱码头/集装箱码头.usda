@@ -1,0 +1,139 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary cameraSettings = {
+            string boundCamera = "/World/Cameras/ReferenceView"
+        }
+        string displayName = "集装箱码头巡检试验场"
+    }
+    defaultPrim = "World"
+    endTimeCode = 1440
+    framesPerSecond = 24
+    metersPerUnit = 1
+    startTimeCode = 0
+    timeCodesPerSecond = 24
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "Site" (
+        prepend references = @./环境材质/港区基础.usdc@
+    )
+    {
+    }
+
+    def Xform "Transfers" (
+        prepend references = @./环境材质/东泊位周转箱.usda@
+    )
+    {
+    }
+
+    def Xform "Yard" (
+        prepend references = @./集装箱堆场/集装箱堆场.usda@
+    )
+    {
+        over "Ground" (
+            active = false
+        )
+        {
+        }
+    }
+
+    def Xform "Cranes" (
+        prepend references = @./起重设备/起重设备.usda@
+    )
+    {
+    }
+
+    def Xform "Harbor" (
+        prepend references = @./港池与远岸/港池与远岸.usda@
+    )
+    {
+    }
+
+    def Xform "Quay" (
+        prepend references = @./泊位设施/泊位设施.usda@
+    )
+    {
+    }
+
+    def PhysicsScene "PhysicsScene"
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+    }
+
+    def "Daylight"
+    {
+        def DomeLight "Sky" (
+            displayName = "海港天光"
+        )
+        {
+            float inputs:intensity = 700
+            asset inputs:texture:file = @./环境材质/海港晴空.hdr@
+            token inputs:texture:format = "latlong"
+        }
+
+        def DistantLight "Sun"
+        {
+            float inputs:angle = 0.85
+            color3f inputs:color = (1, 0.955, 0.879)
+            float inputs:intensity = 1650
+            float3 xformOp:rotateXYZ = (36, -33, -29)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+    }
+
+    def "Cameras"
+    {
+        def Camera "ReferenceView" (
+            displayName = "参考图视角"
+        )
+        {
+            float2 clippingRange = (0.1, 4200)
+            float focalLength = 17
+            float horizontalAperture = 36
+            float verticalAperture = 24
+            matrix4d xformOp:transform = ( (0.8841933840737239, -0.46712103309555236, 0, 0), (0.030173424994068374, 0.05711398302448656, 0.9979115979720881, 0), (-0.4661454965827553, -0.8823468328173582, 0.06459444738361038, 0), (-103.00000000000001, -290, 49.400000000000006, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Camera "QuayWalk" (
+            displayName = "岸线作业视角"
+        )
+        {
+            float2 clippingRange = (0.1, 4200)
+            float focalLength = 24
+            float horizontalAperture = 36
+            float verticalAperture = 24
+            matrix4d xformOp:transform = ( (0.17820357287933708, -0.9839936415511223, -3.4694469519536134e-18, 0), (-0.10161492765160408, -0.01840270343296767, 0.9946535813964162, 0), (-0.9787327996401254, -0.17725082198206996, -0.10326787019824943, 0), (-218.99999999999994, -38, 5.6000000000000005, 0.9999999999999998) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Camera "YardAerial" (
+            displayName = "堆场巡检视角"
+        )
+        {
+            float2 clippingRange = (0.1, 4200)
+            float focalLength = 30
+            float horizontalAperture = 36
+            float verticalAperture = 24
+            matrix4d xformOp:transform = ( (0.6136112517239137, -0.7896082774121683, 0, 0), (0.14044869664618456, 0.10914386667083016, 0.9840537485211508, 0), (-0.7770169852507729, -0.6038264523936728, 0.177871358069454, 0), (-202.99999999999997, -200.99999999999997, 46.999999999999986, 0.9999999999999999) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Camera "BerthView" (
+            displayName = "从港池看泊位"
+        )
+        {
+            float2 clippingRange = (0.1, 4200)
+            float focalLength = 27
+            float horizontalAperture = 36
+            float verticalAperture = 24
+            matrix4d xformOp:transform = ( (-0.8488538744342872, 0.5286275625219512, 0, 0), (-0.0375229916141051, -0.06025326538034184, 0.9974776033131442, 0), (0.5272941541096653, 0.8467127282337894, 0.07098190536091648, -0), (121.00000000000001, 150.99999999999997, 38, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+}
+

@@ -1,0 +1,172 @@
+#usda 1.0
+(
+    defaultPrim = "民用四旋翼"
+    metersPerUnit = 1
+    upAxis = "Z"
+    customLayerData = {
+        string displayName = "民用四旋翼参考机体"
+        string description = "原创工程假设模型；米制、Z向上；根节点为单刚体，机身立方体为碰撞体。"
+    }
+)
+
+def Xform "民用四旋翼" (
+    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    customData = {
+        string displayName = "桥下巡检小型四旋翼参考机"
+        string modelStatus = "工程假设；非实机认证资产"
+    }
+)
+{
+    bool physics:rigidBodyEnabled = true
+    float physics:mass = 1.5
+    point3f physics:centerOfMass = (0, 0, 0)
+    float3 physics:diagonalInertia = (0.018, 0.018, 0.032)
+
+    def Scope "外观" {
+        def Cube "机身碰撞体" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        ) {
+            double size = 2
+            double3 xformOp:translate = (0, 0, 0)
+            float3 xformOp:scale = (0.10, 0.08, 0.03)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.16, 0.19, 0.23)]
+            bool physics:collisionEnabled = true
+        }
+
+        def Cube "机头标记" {
+            double size = 2
+            double3 xformOp:translate = (0.085, 0, 0.034)
+            float3 xformOp:scale = (0.015, 0.035, 0.004)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(1.0, 0.32, 0.06)]
+        }
+
+        def Cube "机臂_前左" {
+            double size = 2
+            double3 xformOp:translate = (0.079550, 0.079550, 0.012)
+            float xformOp:rotateZ = 45
+            float3 xformOp:scale = (0.1125, 0.012, 0.008)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.29)]
+        }
+        def Cube "机臂_前右" {
+            double size = 2
+            double3 xformOp:translate = (0.079550, -0.079550, 0.012)
+            float xformOp:rotateZ = -45
+            float3 xformOp:scale = (0.1125, 0.012, 0.008)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.29)]
+        }
+        def Cube "机臂_后左" {
+            double size = 2
+            double3 xformOp:translate = (-0.079550, 0.079550, 0.012)
+            float xformOp:rotateZ = 135
+            float3 xformOp:scale = (0.1125, 0.012, 0.008)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.29)]
+        }
+        def Cube "机臂_后右" {
+            double size = 2
+            double3 xformOp:translate = (-0.079550, -0.079550, 0.012)
+            float xformOp:rotateZ = 45
+            float3 xformOp:scale = (0.1125, 0.012, 0.008)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.22, 0.25, 0.29)]
+        }
+
+        def Cylinder "电机_前左" {
+            double radius = 0.021
+            double height = 0.032
+            token axis = "Z"
+            double3 xformOp:translate = (0.159099, 0.159099, 0.019)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            color3f[] primvars:displayColor = [(0.12, 0.13, 0.15)]
+        }
+        def Cylinder "电机_前右" {
+            double radius = 0.021
+            double height = 0.032
+            token axis = "Z"
+            double3 xformOp:translate = (0.159099, -0.159099, 0.019)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            color3f[] primvars:displayColor = [(0.12, 0.13, 0.15)]
+        }
+        def Cylinder "电机_后左" {
+            double radius = 0.021
+            double height = 0.032
+            token axis = "Z"
+            double3 xformOp:translate = (-0.159099, 0.159099, 0.019)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            color3f[] primvars:displayColor = [(0.12, 0.13, 0.15)]
+        }
+        def Cylinder "电机_后右" {
+            double radius = 0.021
+            double height = 0.032
+            token axis = "Z"
+            double3 xformOp:translate = (-0.159099, -0.159099, 0.019)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            color3f[] primvars:displayColor = [(0.12, 0.13, 0.15)]
+        }
+
+        def Cube "桨叶_前左_A" {
+            double size = 2
+            double3 xformOp:translate = (0.159099, 0.159099, 0.039)
+            float3 xformOp:scale = (0.0635, 0.004, 0.0012)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.87, 0.39, 0.12)]
+        }
+        def Cube "桨叶_前左_B" {
+            double size = 2
+            double3 xformOp:translate = (0.159099, 0.159099, 0.039)
+            float xformOp:rotateZ = 90
+            float3 xformOp:scale = (0.0635, 0.004, 0.0012)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.87, 0.39, 0.12)]
+        }
+        def Cube "桨叶_前右_A" {
+            double size = 2
+            double3 xformOp:translate = (0.159099, -0.159099, 0.039)
+            float3 xformOp:scale = (0.0635, 0.004, 0.0012)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.87, 0.39, 0.12)]
+        }
+        def Cube "桨叶_前右_B" {
+            double size = 2
+            double3 xformOp:translate = (0.159099, -0.159099, 0.039)
+            float xformOp:rotateZ = 90
+            float3 xformOp:scale = (0.0635, 0.004, 0.0012)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.87, 0.39, 0.12)]
+        }
+        def Cube "桨叶_后左_A" {
+            double size = 2
+            double3 xformOp:translate = (-0.159099, 0.159099, 0.039)
+            float3 xformOp:scale = (0.0635, 0.004, 0.0012)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.87, 0.39, 0.12)]
+        }
+        def Cube "桨叶_后左_B" {
+            double size = 2
+            double3 xformOp:translate = (-0.159099, 0.159099, 0.039)
+            float xformOp:rotateZ = 90
+            float3 xformOp:scale = (0.0635, 0.004, 0.0012)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.87, 0.39, 0.12)]
+        }
+        def Cube "桨叶_后右_A" {
+            double size = 2
+            double3 xformOp:translate = (-0.159099, -0.159099, 0.039)
+            float3 xformOp:scale = (0.0635, 0.004, 0.0012)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.87, 0.39, 0.12)]
+        }
+        def Cube "桨叶_后右_B" {
+            double size = 2
+            double3 xformOp:translate = (-0.159099, -0.159099, 0.039)
+            float xformOp:rotateZ = 90
+            float3 xformOp:scale = (0.0635, 0.004, 0.0012)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            color3f[] primvars:displayColor = [(0.87, 0.39, 0.12)]
+        }
+    }
+}

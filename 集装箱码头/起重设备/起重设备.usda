@@ -1,0 +1,101 @@
+#usda 1.0
+(
+    "四座岸桥与三座轮胎式场桥的总装入口；所有设备保持独立可引用单体资产。"
+    defaultPrim = "LiftingEquipment"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "LiftingEquipment" (
+    customData = {
+        string coordinateFrame = "Right-handed ENU; X east, Y north, Z up; meter"
+    }
+    displayName = "集装箱码头起重设备"
+)
+{
+    def Scope "Materials"
+    {
+    }
+
+    def Scope "Structure"
+    {
+    }
+
+    def Scope "Details"
+    {
+    }
+
+    def Scope "Rigging"
+    {
+    }
+
+    def Scope "QuayCranes"
+    {
+        def Xform "QuayCrane_01" (
+            displayName = "岸桥 01"
+            prepend references = @资产/岸桥/岸桥_01.usda@
+        )
+        {
+            double3 xformOp:translate = (-157, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "QuayCrane_02" (
+            displayName = "岸桥 02"
+            prepend references = @资产/岸桥/岸桥_02.usda@
+        )
+        {
+            double3 xformOp:translate = (-88, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "QuayCrane_03" (
+            displayName = "岸桥 03"
+            prepend references = @资产/岸桥/岸桥_03.usda@
+        )
+        {
+            double3 xformOp:translate = (-19, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "QuayCrane_04" (
+            displayName = "岸桥 04（抬臂）"
+            prepend references = @资产/岸桥/岸桥_04.usda@
+        )
+        {
+            double3 xformOp:translate = (54, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Scope "YardCranes"
+    {
+        def Xform "RubberTyredGantry_01" (
+            displayName = "轮胎式场桥 01"
+            prepend references = @资产/场桥/场桥_01.usda@
+        )
+        {
+            double3 xformOp:translate = (-80, -60, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "RubberTyredGantry_02" (
+            displayName = "轮胎式场桥 02"
+            prepend references = @资产/场桥/场桥_02.usda@
+        )
+        {
+            double3 xformOp:translate = (80, -109, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "RubberTyredGantry_03" (
+            displayName = "轮胎式场桥 03"
+            prepend references = @资产/场桥/场桥_03.usda@
+        )
+        {
+            double3 xformOp:translate = (0, -158, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}
+
